@@ -9,7 +9,7 @@ A modern, responsive, recruiter-friendly personal developer portfolio built with
 - **Name**: Kratika Chauhan
 - **Role**: BTech CSE (AI/ML) Student | Developer | Problem Solver
 - **College**: Galgotia College of Engineering and Technology, Greater Noida
-- **LeetCode**: 126+ Solved Problems | 100 Days Challenge Milestone
+- **LeetCode**: 250+ Solved Problems | 100 Days Challenge Milestone
 - **GitHub**: [github.com/kratikachauhan1](https://github.com/kratikachauhan1)
 - **LinkedIn**: [linkedin.com/in/kratika-chauhan-3710063a1](https://www.linkedin.com/in/kratika-chauhan-3710063a1)
 
