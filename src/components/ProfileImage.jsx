@@ -28,7 +28,7 @@ export default function ProfileImage({ className = '', alt = 'Kratika Chauhan' }
         </div>
         <div className="text-center px-4 relative z-10 space-y-1">
           <span className="text-sm font-bold font-outfit text-white block">Kratika Chauhan</span>
-          <span className="text-[11px] text-amber-400 font-mono block">BTech CSE (AI/ML)</span>
+          <span className="text-[11px] text-amber-400 font-mono block">BTech CSE</span>
         </div>
       </div>
     );

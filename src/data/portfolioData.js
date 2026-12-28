@@ -8,32 +8,32 @@
 export const personalData = {
   name: "Kratika Chauhan",
   initials: "KC",
-  role: "BTech CSE (AI/ML) Student | Developer | Problem Solver",
-  headline: "Specializing in Artificial Intelligence, Machine Learning & Web Development",
+  role: "BTech CSE Student | Developer | Problem Solver",
+  headline: "Computer Science & Engineering Student Building Full-Stack & AI-Powered Software",
   location: "Greater Noida, Uttar Pradesh, India",
   email: "chauhankratika07@gmail.com",
   profileImage: "/images/profile/kratika.jpeg",
   profileImageFallback: "/images/profile/kratika-profile.jpg",
   
-  bio: "I am a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning. I enjoy building practical projects, learning new technologies, solving DSA problems, and continuously improving my development skills.",
+  bio: "I am a Computer Science and Engineering student at Galgotia College of Engineering and Technology. I enjoy building practical projects, learning modern technologies, solving DSA problems, and continuously improving my development skills.",
   
   aboutMe: {
     greeting: "Hi, I'm Kratika",
-    intro: "I’m a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at Galgotia College of Engineering and Technology. I thrive on translating abstract algorithmic concepts into functional, real-world software applications.",
-    educationContext: "BTech CSE (AI/ML) at Galgotia College of Engineering and Technology (2025 – 2029), Knowledge Park 2, Greater Noida.",
+    intro: "I’m a Computer Science and Engineering student at Galgotia College of Engineering and Technology. I thrive on translating algorithmic concepts into functional, real-world software applications.",
+    educationContext: "BTech CSE at Galgotia College of Engineering and Technology (2025 – 2029), Knowledge Park 2, Greater Noida.",
     techInterests: [
-      "Artificial Intelligence & Machine Learning Inference Services",
-      "Full-Stack Web Development (React, FastAPI, Next.js)",
+      "Full-Stack Web Development (React, FastAPI, Flask, Next.js)",
       "Data Structures & Algorithms (C++, Problem Solving)",
+      "Applied AI/ML & OCR/NLP Software Systems",
       "Collaborative Software Engineering & Git Version Control"
     ],
     infoCards: [
-      { label: "Education", value: "BTech CSE (AI/ML)", detail: "2025 – 2029" },
+      { label: "Education", value: "BTech CSE", detail: "2025 – 2029 • 8.4 CGPA" },
       { label: "College", value: "Galgotia College of Engg & Tech", detail: "Knowledge Park 2" },
       { label: "Location", value: "Greater Noida, UP, India", detail: "Active Student" },
-      { label: "Core Focus", value: "Software Dev • DSA • AI/ML", detail: "Hands-on Projects" }
+      { label: "Core Focus", value: "Software Dev • DSA • Web/AI", detail: "Hands-on Projects" }
     ],
-    learningFocus: "Currently deepening expertise in Advanced ML concepts, full-stack API integration, and continuous C++ problem-solving on LeetCode.",
+    learningFocus: "Currently deepening expertise in full-stack system design, applied AI/ML integrations, and continuous C++ problem-solving on LeetCode.",
     growthMindset: "Focusing on continuous skill acquisition, practical software construction, and preparing for engineering internships and technical roles."
   },
 
@@ -41,7 +41,7 @@ export const personalData = {
 
   socials: {
     github: "https://github.com/kratikachauhan1",
-    linkedin: "https://www.linkedin.com/in/kratika-chauhan-3710063a1",
+    linkedin: "https://www.linkedin.com/in/kratika-chauhan-/",
     leetcode: "https://leetcode.com/u/kratikaa_chauhan/",
     leetcodeUsername: "kratikaa_chauhan",
     email: "chauhankratika07@gmail.com"
@@ -163,8 +163,8 @@ export const dsaData = {
   platform: "LeetCode",
   username: "kratikaa_chauhan",
   profileUrl: "https://leetcode.com/u/kratikaa_chauhan/",
-  problemsSolved: 126,
-  achievementBadge: "100 Days of LeetCode",
+  problemsSolved: 255,
+  achievementBadge: "100 Days Badge 2026",
   primaryLanguage: "C++ & Python",
   topicsCovered: [
     "Data Structures",
@@ -172,31 +172,43 @@ export const dsaData = {
     "Problem Solving",
     "Arrays & Strings",
     "Binary Trees",
-    "Sorting & Searching"
+    "Dynamic Programming"
   ]
 };
 
 export const educationData = [
   {
-    degree: "BTech – Computer Science & Engineering (AI/ML)",
+    degree: "BTech – Computer Science & Engineering",
     institution: "Galgotia College of Engineering and Technology",
     location: "Knowledge Park 2, Greater Noida",
     duration: "2025 – 2029",
-    status: "Currently Pursuing (1st Year)",
+    status: "CGPA: 8.4",
     highlights: [
-      "Specialization in Artificial Intelligence and Machine Learning",
-      "Coursework in Programming, Mathematics, Data Structures, and AI/ML fundamentals",
-      "Building practical web and AI inference software projects"
+      "CGPA: 8.4",
+      "Pursuing Bachelor of Technology in Computer Science & Engineering",
+      "Coursework in Programming, Mathematics, Data Structures, and Software Engineering",
+      "Building practical web, OCR/NLP, and AI inference software projects"
     ]
   },
   {
-    degree: "Class XII",
+    degree: "Class XII (Higher Secondary)",
     institution: "Senior Secondary School",
     location: "Uttar Pradesh, India",
     duration: "2024",
-    status: "Completed",
+    status: "Percentage: 93%",
     highlights: [
+      "Secured 93% in Class XII Board Examinations",
       "Strong foundation in Science, Mathematics, and Computer Science fundamentals"
+    ]
+  },
+  {
+    degree: "Class X (Secondary)",
+    institution: "Secondary School",
+    location: "Uttar Pradesh, India",
+    duration: "2022",
+    status: "Percentage: 92%",
+    highlights: [
+      "Secured 92% in Class X Board Examinations"
     ]
   }
 ];
@@ -242,17 +254,24 @@ export const experienceData = {
 
 export const achievementsData = [
   {
-    title: "100 Days of LeetCode",
+    title: "100 Days Badge 2026 — LeetCode",
     issuer: "LeetCode Milestone",
-    date: "Achieved",
-    description: "Maintained a continuous 100-day problem-solving streak on LeetCode.",
+    date: "Sep 2026",
+    description: "Earned the 100 Days Badge 2026 on LeetCode with 184+ total active coding days.",
     icon: "Flame"
   },
   {
-    title: "126+ LeetCode Problems Solved",
+    title: "50 Days Badge 2026 & June Challenge",
+    issuer: "LeetCode Badges",
+    date: "Jun 2026",
+    description: "Earned the 50 Days Badge 2026 and June LeetCoding Challenge badge for consistent daily problem solving.",
+    icon: "Award"
+  },
+  {
+    title: "255+ LeetCode Problems Solved",
     issuer: "LeetCode Practice",
     date: "Ongoing",
-    description: "Successfully solved 126+ algorithmic problems across Data Structures & Algorithms.",
+    description: "Solved 255+ algorithmic problems (78 Easy, 125 Medium, 52 Hard) across Data Structures & Algorithms.",
     icon: "Target"
   }
 ];
