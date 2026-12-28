@@ -38,6 +38,7 @@ export const personalData = {
   },
 
   resumePath: "/resume/Kratika-Chauhan-Resume.pdf",
+  web3formsAccessKey: "", // Optional: add free key from https://web3forms.com for instant inbox delivery
 
   socials: {
     github: "https://github.com/kratikachauhan1",
@@ -98,62 +99,64 @@ export const skillsData = [
 
 export const projectsData = [
   {
-    id: "astra",
-    name: "ASTRA",
-    tagline: "AI/ML-oriented project with web inference service & full-stack integration",
-    description: "An AI/ML-oriented project involving a web inference service and full-stack integration. It features automated inference endpoints, health monitoring, and modular API glue connecting machine learning backend logic with modern frontends.",
-    problemSolved: "Simplifies deploying and connecting machine learning inference models with modern frontend interfaces with real-time health monitoring.",
-    technologies: ["Python", "FastAPI", "Next.js", "API Integration", "Git/GitHub"],
-    github: "https://github.com/kratikachauhan1",
+    id: "brief-ready",
+    name: "BriefReady",
+    tagline: "Client & meeting intelligence workspace with Chrome extension & AI extraction",
+    description: "A full-stack client and project intelligence workspace for freelancers and small agencies. Combines a Manifest V3 Chrome extension for Google Meet audio capture, post-meeting Groq Whisper transcription, optional Google Gemini evidence-backed requirement extraction, and PDF brief export.",
+    problemSolved: "Eliminates missed client requirements from discovery calls by pairing stereo meeting transcription with verbatim quote-backed requirement tracking.",
+    technologies: ["Python", "FastAPI", "React", "Chrome Extension (MV3)", "Groq Whisper API", "Google Gemini API", "Docker"],
+    github: "https://github.com/kratikachauhan1/Brief-Ready",
     demo: "",
     featured: true,
-    imagePlaceholder: "linear-gradient(135deg, #0d172a 0%, #1e1b4b 100%)",
+    imagePlaceholder: "linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%)",
     contribution: {
-      title: "Web Inference Service & Full-Stack Glue",
+      title: "Full-Stack & AI Integration",
       details: [
-        "Demo inference API development",
-        "FastAPI integration",
-        "Frontend/backend integration",
-        "Health monitoring",
-        "Deployment-related integration"
+        "Built Manifest V3 Chrome extension to capture Google Meet calls and split stereo audio channels.",
+        "Integrated Groq Whisper (whisper-large-v3) post-meeting transcription with automatic chunking.",
+        "Added optional Google Gemini requirement extraction classified into STATED, UNCLEAR, MISSING, and CONFLICT with verbatim quotes.",
+        "Implemented human-in-the-loop review workflows, checklists, and PDF brief export."
+      ]
+    }
+  },
+  {
+    id: "allerguard",
+    name: "AllerGuard",
+    tagline: "Personalized allergy awareness & multi-category ingredient screening platform",
+    description: "A Flask and PostgreSQL web application helping individuals and families maintain personal allergy profiles and screen ingredient lists across Food (FDA Big 9+), Cosmetics & Skincare, Medication, Environmental, and Custom allergens alongside symptom journaling.",
+    problemSolved: "Centralizes multi-category allergen tracking and ingredient screening in one platform so users with multiple sensitivities can check products safely.",
+    technologies: ["Python", "Flask", "PostgreSQL", "SQLAlchemy", "Alembic", "Tesseract OCR", "pytest"],
+    github: "https://github.com/kratikachauhan1/AllerGuard",
+    demo: "",
+    featured: true,
+    imagePlaceholder: "linear-gradient(135deg, #3b0764 0%, #1e1b4b 100%)",
+    contribution: {
+      title: "Full-Stack Developer",
+      details: [
+        "Designed categorized allergen taxonomy across Food, Skin/Contact, Medication, and Environmental triggers.",
+        "Built relational PostgreSQL database models and Alembic schema migrations.",
+        "Implemented secure user authentication, CSRF protection (Flask-WTF), and symptom journaling.",
+        "Added automated test suites using pytest."
       ]
     }
   },
   {
     id: "eat-safe",
-    name: "Eat Safe",
-    tagline: "Food & allergy-focused web application",
-    description: "A food/allergy-focused web application designed to help users identify and manage food-related safety information and ingredient allergens.",
-    problemSolved: "Helps users with dietary restrictions or food allergies quickly inspect food safety information.",
-    technologies: ["React", "JavaScript", "HTML", "CSS", "Git"],
+    name: "EAT SAFE",
+    tagline: "AI-powered personalized allergen detection from food labels",
+    description: "A multi-user assistive food-label screening application enabling users to configure personalized allergen profiles, upload or photograph food packaging labels, run OpenCV preprocessing and Tesseract OCR, and match ingredients against 17+ FSSAI-aligned allergen categories.",
+    problemSolved: "Helps users with food allergies quickly scan packaging labels or barcodes to detect explicit and precautionary allergens before purchasing.",
+    technologies: ["Python", "Flask", "OpenCV", "Tesseract OCR", "PostgreSQL", "Open Food Facts API", "pytest"],
     github: "https://github.com/kratikachauhan1/EAT-SAFE",
     demo: "",
     featured: true,
     imagePlaceholder: "linear-gradient(135deg, #064e3b 0%, #022c22 100%)",
     contribution: {
-      title: "Frontend Developer",
+      title: "Full-Stack & OCR Pipeline Developer",
       details: [
-        "Designed clean, responsive web user interfaces.",
-        "Implemented interactive search and allergen alert filter components."
-      ]
-    }
-  },
-  {
-    id: "expense-tracker",
-    name: "Expense Tracker",
-    tagline: "Practical expense tracking & spending management project",
-    description: "A practical expense tracking project for managing and organizing personal expenses using Python and Pandas.",
-    problemSolved: "Simplifies tracking daily personal expenses, calculating totals, and categorizing spending habits.",
-    technologies: ["Python", "Pandas", "File I/O"],
-    github: "https://github.com/kratikachauhan1",
-    demo: "",
-    featured: true,
-    imagePlaceholder: "linear-gradient(135deg, #1e3a8a 0%, #172554 100%)",
-    contribution: {
-      title: "Core Developer",
-      details: [
-        "Developed Python expense tracking logic.",
-        "Utilized Pandas for data parsing and spending breakdown summaries."
+        "Built OpenCV image preprocessing and Tesseract OCR text extraction with deterministic NLP phrase matching.",
+        "Integrated Open Food Facts API barcode lookup with fallback to physical label camera scanning.",
+        "Implemented background scan queue polling, CSRF protection, rate limiting, and per-user data isolation."
       ]
     }
   }
@@ -218,36 +221,36 @@ export const experienceData = {
   summary: "Actively building real-world software projects, refining problem-solving skills through algorithmic coding, and collaborating on technical repositories.",
   timeline: [
     {
-      role: "ASTRA - Web Inference Service & Full-Stack Glue",
-      organization: "ASTRA Repository Project",
+      role: "BriefReady - Client & Meeting Intelligence Workspace",
+      organization: "Full-Stack & AI Project",
       period: "Recent",
-      type: "Team Collaboration Project",
-      description: "Implemented demo inference API using FastAPI, integrated frontend and backend components, set up health monitoring and deployment-related integration.",
-      skillsUsed: ["Python", "FastAPI", "Next.js", "API Integration", "Git/GitHub"]
+      type: "Full-Stack AI Application",
+      description: "Built a workspace combining a Chrome MV3 Google Meet recorder, Groq Whisper transcription, optional Google Gemini requirement extraction, and PDF brief export.",
+      skillsUsed: ["Python", "FastAPI", "React", "Groq Whisper", "Gemini API", "Docker"]
     },
     {
-      role: "Eat Safe - Food/Allergy Web Application",
-      organization: "Frontend Web Project",
+      role: "AllerGuard - Multi-Category Allergy Screening Platform",
+      organization: "Full-Stack Web Project",
       period: "Recent",
-      type: "Web Application Project",
-      description: "Developed food and allergy safety identification web interface with responsive search filtering and ingredient analysis components.",
-      skillsUsed: ["React", "JavaScript", "HTML", "CSS", "Git"]
+      type: "Web & Database Application",
+      description: "Engineered a Flask & PostgreSQL platform for Food, Cosmetics, Medication, and Environmental allergy profiles with Alembic migrations and pytest suites.",
+      skillsUsed: ["Python", "Flask", "PostgreSQL", "SQLAlchemy", "Tesseract OCR", "pytest"]
     },
     {
-      role: "Expense Tracker & Python Data Processing",
-      organization: "Personal Project",
+      role: "EAT SAFE - Food Label Allergen Screening Platform",
+      organization: "Computer Vision & Web Project",
       period: "Recent",
-      type: "Data Management Project",
-      description: "Built practical personal finance tracker utilizing Python and Pandas for expense categorization and summary reporting.",
-      skillsUsed: ["Python", "Pandas", "File I/O"]
+      type: "Assistive AI/OCR Project",
+      description: "Developed an assistive food-label scanner using OpenCV, Tesseract OCR, deterministic NLP matching, and Open Food Facts barcode lookup.",
+      skillsUsed: ["Python", "Flask", "OpenCV", "Tesseract OCR", "PostgreSQL"]
     },
     {
-      role: "LeetCode 100 Days Challenge & Algorithmic Practice",
-      organization: "Independent Learning",
+      role: "LeetCode 255+ Problems & 100 Days Badge 2026",
+      organization: "Independent Problem Solving",
       period: "Ongoing",
-      type: "Problem Solving Practice",
-      description: "Solved over 126 algorithmic problems on LeetCode with continuous daily problem-solving dedication.",
-      skillsUsed: ["C++", "Data Structures", "Algorithms"]
+      type: "DSA & Competitive Practice",
+      description: "Solved 255+ algorithmic problems (78 Easy, 125 Medium, 52 Hard) across 184+ active days on LeetCode.",
+      skillsUsed: ["C++", "Python", "Data Structures", "Algorithms"]
     }
   ]
 };

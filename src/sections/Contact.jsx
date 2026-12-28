@@ -53,32 +53,67 @@ export default function Contact() {
     setSubmitError('');
 
     try {
+      // Option 1: Use Web3Forms if an access key is configured in portfolioData.js
+      if (personalData.web3formsAccessKey) {
+        const res = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/json'
+          },
+          body: JSON.stringify({
+            access_key: personalData.web3formsAccessKey,
+            name: formData.name,
+            email: formData.email,
+            subject: `Portfolio Contact: ${formData.subject}`,
+            message: formData.message
+          })
+        });
+        const result = await res.json();
+        if (!res.ok || !result.success) {
+          throw new Error(result.message || 'Failed to send message.');
+        }
+        setSubmitted(true);
+        setFormData({ name: '', email: '', subject: '', message: '' });
+        return;
+      }
+
+      // Option 2: FormSubmit AJAX with FormData (avoids JSON CORS preflight issues)
+      const payload = new FormData();
+      payload.append('name', formData.name);
+      payload.append('email', formData.email);
+      payload.append('subject', formData.subject);
+      payload.append('message', formData.message);
+      payload.append('_subject', `Portfolio Contact: ${formData.subject}`);
+      payload.append('_replyto', formData.email);
+      payload.append('_captcha', 'false');
+      payload.append('_template', 'table');
+
       const response = await fetch(`https://formsubmit.co/ajax/${personalData.email}`, {
         method: 'POST',
         headers: {
-          'Content-Type': 'application/json',
           Accept: 'application/json'
         },
-        body: JSON.stringify({
-          name: formData.name,
-          email: formData.email,
-          subject: formData.subject,
-          message: formData.message,
-          _subject: `Portfolio Contact: ${formData.subject}`,
-          _template: 'table'
-        })
+        body: payload
       });
 
       const data = await response.json();
       if (!response.ok || (data.success !== 'true' && data.success !== true)) {
+        const msg = (data.message || '').toLowerCase();
+        if (msg.includes('activate') || msg.includes('activation')) {
+          throw new Error(
+            'FormSubmit activation pending: please check your inbox (including Spam) for the one-time FormSubmit activation link, or use the direct email button below.'
+          );
+        }
         throw new Error(data.message || 'Unable to send message right now.');
       }
 
       setSubmitted(true);
       setFormData({ name: '', email: '', subject: '', message: '' });
-    } catch {
+    } catch (err) {
       setSubmitError(
-        'Could not send automatically (network or ad-blocker restriction). Please use the direct email button below.'
+        err?.message ||
+          'Could not send automatically. Please click the direct email button below to send via your email app.'
       );
     } finally {
       setIsSubmitting(false);
