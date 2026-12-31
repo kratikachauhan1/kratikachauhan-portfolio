@@ -101,6 +101,7 @@ export const projectsData = [
   {
     id: "brief-ready",
     name: "BriefReady",
+    timeline: "Dec 2026",
     tagline: "Client & meeting intelligence workspace with Chrome extension & AI extraction",
     description: "A full-stack client and project intelligence workspace for freelancers and small agencies. Combines a Manifest V3 Chrome extension for Google Meet audio capture, post-meeting Groq Whisper transcription, optional Google Gemini evidence-backed requirement extraction, and PDF brief export.",
     problemSolved: "Eliminates missed client requirements from discovery calls by pairing stereo meeting transcription with verbatim quote-backed requirement tracking.",
@@ -122,6 +123,7 @@ export const projectsData = [
   {
     id: "allerguard",
     name: "AllerGuard",
+    timeline: "Nov – Dec 2026",
     tagline: "Personalized allergy awareness & multi-category ingredient screening platform",
     description: "A Flask and PostgreSQL web application helping individuals and families maintain personal allergy profiles and screen ingredient lists across Food (FDA Big 9+), Cosmetics & Skincare, Medication, Environmental, and Custom allergens alongside symptom journaling.",
     problemSolved: "Centralizes multi-category allergen tracking and ingredient screening in one platform so users with multiple sensitivities can check products safely.",
@@ -143,6 +145,7 @@ export const projectsData = [
   {
     id: "eat-safe",
     name: "EAT SAFE",
+    timeline: "Sep – Oct 2026",
     tagline: "AI-powered personalized allergen detection from food labels",
     description: "A multi-user assistive food-label screening application enabling users to configure personalized allergen profiles, upload or photograph food packaging labels, run OpenCV preprocessing and Tesseract OCR, and match ingredients against 17+ FSSAI-aligned allergen categories.",
     problemSolved: "Helps users with food allergies quickly scan packaging labels or barcodes to detect explicit and precautionary allergens before purchasing.",
@@ -223,7 +226,7 @@ export const experienceData = {
     {
       role: "BriefReady - Client & Meeting Intelligence Workspace",
       organization: "Full-Stack & AI Project",
-      period: "Recent",
+      period: "Dec 2026",
       type: "Full-Stack AI Application",
       description: "Built a workspace combining a Chrome MV3 Google Meet recorder, Groq Whisper transcription, optional Google Gemini requirement extraction, and PDF brief export.",
       skillsUsed: ["Python", "FastAPI", "React", "Groq Whisper", "Gemini API", "Docker"]
@@ -231,7 +234,7 @@ export const experienceData = {
     {
       role: "AllerGuard - Multi-Category Allergy Screening Platform",
       organization: "Full-Stack Web Project",
-      period: "Recent",
+      period: "Nov – Dec 2026",
       type: "Web & Database Application",
       description: "Engineered a Flask & PostgreSQL platform for Food, Cosmetics, Medication, and Environmental allergy profiles with Alembic migrations and pytest suites.",
       skillsUsed: ["Python", "Flask", "PostgreSQL", "SQLAlchemy", "Tesseract OCR", "pytest"]
@@ -239,7 +242,7 @@ export const experienceData = {
     {
       role: "EAT SAFE - Food Label Allergen Screening Platform",
       organization: "Computer Vision & Web Project",
-      period: "Recent",
+      period: "Sep – Oct 2026",
       type: "Assistive AI/OCR Project",
       description: "Developed an assistive food-label scanner using OpenCV, Tesseract OCR, deterministic NLP matching, and Open Food Facts barcode lookup.",
       skillsUsed: ["Python", "Flask", "OpenCV", "Tesseract OCR", "PostgreSQL"]

@@ -37,10 +37,17 @@ export default function Projects() {
                   style={{ background: project.imagePlaceholder }}
                 >
                   <div className="absolute inset-0 bg-slate-950/40 backdrop-blur-[2px]" />
-                  <div className="relative z-10 flex items-center justify-between">
-                    <span className="px-2.5 py-1 rounded-md text-[10px] uppercase font-mono font-bold tracking-wider bg-slate-900/90 text-amber-400 border border-slate-800">
-                      {project.technologies[0]}
-                    </span>
+                  <div className="relative z-10 flex items-center justify-between gap-2">
+                    <div className="flex items-center gap-2">
+                      <span className="px-2.5 py-1 rounded-md text-[10px] uppercase font-mono font-bold tracking-wider bg-slate-900/90 text-amber-400 border border-slate-800">
+                        {project.technologies[0]}
+                      </span>
+                      {project.timeline && (
+                        <span className="px-2.5 py-1 rounded-md text-[10px] font-mono font-medium bg-slate-900/80 text-slate-300 border border-slate-800">
+                          {project.timeline}
+                        </span>
+                      )}
+                    </div>
                     <button
                       onClick={() => setSelectedProject(project)}
                       className="p-2 rounded-xl bg-slate-900/80 hover:bg-slate-900 text-slate-300 hover:text-white transition-colors"

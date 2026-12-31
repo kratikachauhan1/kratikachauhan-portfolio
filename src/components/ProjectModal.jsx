@@ -40,6 +40,11 @@ export default function ProjectModal({ project, onClose }) {
             <span className="px-3 py-1 text-xs font-semibold rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/30">
               Project Details
             </span>
+            {project.timeline && (
+              <span className="px-3 py-1 text-xs font-mono rounded-full bg-slate-800 text-slate-300 border border-slate-700">
+                {project.timeline}
+              </span>
+            )}
           </div>
           <h2 className="text-2xl sm:text-3xl font-bold font-outfit text-white">
             {project.name}
